@@ -5,7 +5,7 @@ using NATS.Client.JetStream;
 
 /// <summary>
 /// A stand-in for the Software Center, when the help desk runs alone: three buttons on NATS, in the dashboard.
-/// They send what contracts/help-desk.md says they send, as plain JSON. No Wolverine, and no header saying what it is,
+/// They send what .norn/externals/raw.githubusercontent.com/hypertheory-labs/software-center/titles.md says they send, as plain JSON. No Wolverine, and no header saying what it is,
 /// so nothing here can come to depend on how the Software Center sends things.
 /// </summary>
 /// <remarks>

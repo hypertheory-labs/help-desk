@@ -26,7 +26,7 @@ builder.UseWolverine(opts =>
         .AutoProvision()
         .UseJetStream(_ => { }); // the streams are in nats-data/streams
 
-    // What software there is (contracts/help-desk.md), from the start, so an empty database fills itself.
+    // What software there is (.norn/externals/raw.githubusercontent.com/hypertheory-labs/software-center/titles.md), from the start, so an empty database fills itself.
     // WHY DefaultIncomingMessage: the sender names its own type in a header, and that name is theirs, not ours.
     // Whatever arrives here is a Title.
     opts.ListenToNatsSubject("software-center.titles.>")

@@ -3,7 +3,7 @@ using NATS.Client.Core;
 namespace Issues.Tests;
 
 /// <summary>
-/// What software there is, as the Software Center tells us (contracts/help-desk.md). The titles go in on NATS as plain
+/// What software there is, as the Software Center tells us (.norn/externals/raw.githubusercontent.com/hypertheory-labs/software-center/titles.md). The titles go in on NATS as plain
 /// JSON, the way the contract writes it, and we look at what was kept.
 /// </summary>
 public class Titles(IssuesHost app)

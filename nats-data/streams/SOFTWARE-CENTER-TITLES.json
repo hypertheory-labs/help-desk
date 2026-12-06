@@ -1,6 +1,6 @@
 {
   "name": "SOFTWARE-CENTER-TITLES",
-  "description": "What software there is, from the Software Center (contracts/help-desk.md). Theirs: we make it only when we run alone. The latest for each title.",
+  "description": "What software there is, from the Software Center (.norn/externals/raw.githubusercontent.com/hypertheory-labs/software-center/titles.md). Theirs: we make it only when we run alone. The latest for each title.",
   "subjects": ["software-center.titles.>"],
   "retention": "limits",
   "storage": "file",

@@ -1,6 +1,6 @@
 using JasperFx.Aspire;
 
-// The help desk, by itself. All it knows about the Software Center is contracts/help-desk.md.
+// The help desk, by itself. All it knows about the Software Center is what that publishes, and we adopted (.norn/externals).
 var builder = DistributedApplication.CreateBuilder(args);
 
 var nats = builder.AddNats("nats")

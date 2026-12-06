@@ -6,7 +6,7 @@ using Wolverine.Runtime.Handlers;
 
 namespace Issues;
 
-/// <summary>One title the Software Center says there is, in the words of contracts/help-desk.md. Ours, and kept as it came.</summary>
+/// <summary>One title the Software Center says there is, in the words of .norn/externals/raw.githubusercontent.com/hypertheory-labs/software-center/titles.md. Ours, and kept as it came.</summary>
 /// <remarks>
 /// WHY a document and not events: we decide nothing about a title. The Software Center does, and this is our copy.
 /// WHY <c>Name</c>: C# won't let a record called Title have a property called Title. The contract calls it <c>title</c>.

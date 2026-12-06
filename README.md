@@ -1,9 +1,11 @@
 # Help desk
 
-Another team's app: where people say what's wrong with the software they have. It's here, beside `SoftwareSolution/`,
-for convenience, and it shares no code with it. All it knows about the Software Center is in
-[`contracts/help-desk.md`](../contracts/help-desk.md). Nothing checks that yet but us: the pipeline will, once this is
-merged (`plans/2026-12-05-poplin.md`).
+Another team's app: where people say what's wrong with the software they have. All it knows about the Software Center
+is what that publishes: [what software there is](.norn/externals/raw.githubusercontent.com/hypertheory-labs/software-center/titles.md), which we adopted. What we send is
+[what issues there are](.norn/published/issues.md). Nothing checks that yet but us.
+
+It was born beside the Software Center, in [its repository](https://github.com/hypertheory-labs/software-center/tree/help-desk-left-here),
+and moved here on 2026-12-06 (`plans/2026-12-06-mull.md`).
 
 So far it only knows what software there is. Nobody can report an issue yet.
 
@@ -19,7 +21,6 @@ flowchart LR
 You need the .NET 11 SDK, the [Aspire CLI](https://aspire.dev) and Docker.
 
 ```bash
-cd HelpDesk
 aspire start
 ```
 
@@ -43,7 +44,6 @@ goes with it. The titles come back from the stream.
 The tests start SQL Server and NATS in Docker, so nothing has to be running.
 
 ```bash
-cd HelpDesk
 dotnet test --project Issues.Tests
 ```
 
@@ -54,4 +54,4 @@ dotnet test --project Issues.Tests
 ```
 
 Wolverine generates code. In Debug that happens as the app runs. This writes it ahead, then builds without the
-compiler, into `HelpDesk/artifacts`.
+compiler, into `artifacts`.
